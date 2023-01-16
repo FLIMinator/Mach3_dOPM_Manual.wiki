@@ -6,7 +6,7 @@ Welcome to the wiki for Mach3-dOPM_Manual (https://mach3cancer.org/). This is an
 
 This wiki is intended to be the main source of documentation both for **users** with access to an Mach3-dOPM microscopes.
 
-**NOTE - COLLABORATORS PLEASE ADD YOUR NOTES VIA CORRESPONDING NOTES SECTION AT THE BOTTOM OF THIS PAGE**
+**NOTE - please add your notes via corresponding collaborators note section at the bottom of this page**
 
 ***
 * [Getting Started](https://github.com/FLIMinator/Mach3Manual/wiki/Getting-Started)
