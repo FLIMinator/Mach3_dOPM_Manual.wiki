@@ -9,3 +9,6 @@ This wiki is intended to be the main source of documentation both for **users** 
 ***
 * [Getting Started](https://github.com/FLIMinator/Mach3Manual/wiki/Getting-Started)
 * [Hardware Reference](https://github.com/FLIMinator/Mach3Manual/wiki/Hardware-Reference)
+
+***
+![https://github.com/FLIMinator/Mach3Manual/blob/main/Mach3_pic.png](Home page image)
