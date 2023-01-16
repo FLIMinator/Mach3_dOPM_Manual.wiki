@@ -1,6 +1,6 @@
-Welcome to the Mach3Manual wiki!
-
 # Mach3-dOPM_Manual
+
+Welcome to the Mach3Manual wiki!
 
 Welcome to the wiki for Mach3-dOPM_Manual (https://mach3cancer.org/). This is an open-source project that aims to allow experimenters to conduct their own dOPM studies. 
 
