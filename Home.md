@@ -11,4 +11,4 @@ This wiki is intended to be the main source of documentation both for **users** 
 * [Hardware Reference](https://github.com/FLIMinator/Mach3Manual/wiki/Hardware-Reference)
 
 ***
-![https://github.com/FLIMinator/Mach3Manual/blob/main/Mach3_pic.png](Home page image)
+![Logo](https://github.com/FLIMinator/Mach3Manual/blob/main/Mach3_pic.png)
