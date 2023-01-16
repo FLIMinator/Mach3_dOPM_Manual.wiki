@@ -13,3 +13,12 @@ This wiki is intended to be the main source of documentation both for **users** 
 
 ***
 ![Logo](https://github.com/FLIMinator/Mach3Manual/blob/main/Mach3_pic.png)
+
+***
+## Notes
+Project involves following collaborators. Here is were we share notes that can contribute to improving this manual:
+* [https://github.com/FLIMinator/Mach3Manual/wiki/IRB-notes](IRB notes)
+* [https://github.com/FLIMinator/Mach3Manual/wiki/IGC-notes](IGC notes)
+* [https://github.com/FLIMinator/Mach3Manual/wiki/Crick-notes](Crick notes)
+* [https://github.com/FLIMinator/Mach3Manual/wiki/ICR-notes](ICR notes)
+* [https://github.com/FLIMinator/Mach3Manual/wiki/Imperial-notes](Imperial College notes)
