@@ -5,5 +5,3 @@ Welcome to the Mach3Manual wiki!
 Welcome to the wiki for Mach3-dOPM_Manual (https://mach3cancer.org/). This is an open-source project that aims to allow experimenters to conduct their own dOPM studies. 
 
 This wiki is intended to be the main source of documentation both for **users** with access to an Mach3-dOPM microscopes.
-
-# Mach3-dOPM_Manual
