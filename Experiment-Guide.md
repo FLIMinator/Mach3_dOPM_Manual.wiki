@@ -4,7 +4,7 @@ For a successful dOPM experiment it is important to follow this guide.
 
 1. System start-up
 2. Checking dOPM optics are aligned
-3. Creating/recording[plate-map and metadata](https://github.com/FLIMinator/Mach3Manual/wiki/Plate-map-and-metadata)
+3. Creating/recording [plate-map and metadata](https://github.com/FLIMinator/Mach3Manual/wiki/Plate-map-and-metadata)
 4. Recording plate map stage coordinates
 5. Previewing the plate with 4x-20x
 6. Manual prefind with 4x-20x
