@@ -17,8 +17,8 @@ This wiki is intended to be the main source of documentation both for **users** 
 ***
 ## Notes
 Project involves following collaborators. Here is were we share notes that can contribute to improving this manual:
-* (https://github.com/FLIMinator/Mach3Manual/wiki/IRB-notes)[IRB notes]
-* (https://github.com/FLIMinator/Mach3Manual/wiki/IGC-notes)[IGC notes]
-* (https://github.com/FLIMinator/Mach3Manual/wiki/Crick-notes)[Crick notes]
-* (https://github.com/FLIMinator/Mach3Manual/wiki/ICR-notes)[ICR notes]
-* (https://github.com/FLIMinator/Mach3Manual/wiki/Imperial-notes)[Imperial College notes]
+* [IRB notes](https://github.com/FLIMinator/Mach3Manual/wiki/IRB-notes)
+* [IGC notes](https://github.com/FLIMinator/Mach3Manual/wiki/IGC-notes)
+* [Crick notes](https://github.com/FLIMinator/Mach3Manual/wiki/Crick-notes)
+* [ICR notes](https://github.com/FLIMinator/Mach3Manual/wiki/ICR-notes)
+* [Imperial College notes](https://github.com/FLIMinator/Mach3Manual/wiki/Imperial-notes)
