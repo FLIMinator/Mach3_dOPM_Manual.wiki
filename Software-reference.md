@@ -5,4 +5,16 @@
 * [NIS elements: macros](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:macros)
 * [NIS elements: Ti2 configuration](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:Ti2-configuration)
 * [NIS elements: system diagnostics](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:system-diagnostics)
+* [NIS elements: position-lists](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:position-lists)
+* [NIS elements: ND-acquisition](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:ND-acquisition)
+* [NIS elements: JOBs](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:JOBs)
+* [NIS elements: Perfect Focus-(PFS)](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:Perfect-Focus-(PFS))
+* [NIS elements: Wide-field-imaging](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:Wide-field-imaging)
+* [NIS elements: dOPM-imaging](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:dOPM-imaging)
+* [NIS elements: XYZ control](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:XYZ-control)
+* [Light-sheets-mirror-control](https://github.com/FLIMinator/Mach3Manual/wiki/Light-sheets-mirror-controls)
+* [Laser-controls](https://github.com/FLIMinator/Mach3Manual/wiki/Laser-controls)
+* [dOPM scanning mirrors control](https://github.com/FLIMinator/Mach3Manual/wiki/dOPM-scanning-mirrors-control)
+* [deskewing and fusing data](https://github.com/FLIMinator/Mach3Manual/wiki/deskewing-and-fusing-data)
+
 ## For developers
