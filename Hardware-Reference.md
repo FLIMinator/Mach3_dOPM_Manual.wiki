@@ -1,1 +1,3 @@
-[## Installation Need to install: * Nikon NIS-Elements * Other software ## Setup * Setup NIS-Elements configuration ## Running * Snap an image](Mach3Manual)
+[Mach3Manual](https://github.com/FLIMinator/Mach3Manual/wiki#mach3-dopm_manual)
+## Diagram
+## Parts List
