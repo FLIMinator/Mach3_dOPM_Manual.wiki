@@ -2,7 +2,7 @@
 
 | Step| Hardware |Photo |Notes|
 |-----|-----|--------|-|
-|1| Microscope control box  | <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/microscope_control_box.jpg" width="600" height="200">| This should be left on even when not using the microscope - see Nikon manual/consult Nikon   |     
+|1| Microscope control box  | <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/microscope_control_box.jpg" width="1200" height="200">| This should be left on even when not using the microscope - see Nikon manual/consult Nikon   |     
 |2| Microscope | <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/microscope.jpg" width="300" height="200">| This is where we power the microscope on and off  - see Nikon manual/consult Nikon   |   
 |3| Microscope enclosure temp control | <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/oko_labs_enclosure_controller.jpg" width="300" height="200">| This controls the Okolab enclosure temperature - see Okolab environment control manuals. Normally we’d run this at 37 degrees for live imaging   |   
 |4| Microscope enclosure humidity control | <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/okolabs_humidifier%23.jpg" width="300" height="200">| This is the humidifier for the mixed gas feed, typically 5% CO2  - see Okolab environment control manuals. Normally we’d check this at the start of the experiment to make sure it is topped up.   |   
