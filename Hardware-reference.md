@@ -1,7 +1,8 @@
 [Mach3Manual](https://github.com/FLIMinator/Mach3Manual/wiki#mach3-dopm_manual): Editing Hardware Reference
 
 ## Photo of system
-![IRB system photo](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png)
+
+![IRB system photo](<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png width="600" height="300">)
 ## Diagram
 
 ## Parts List
