@@ -8,11 +8,18 @@
 
 ## Parts List
 
-### filters in NIS-Elements
+### Determining filter setup within NIS-Elements
+
+Each dOPM system should be using the same laser lines and emission filters and dichroics. Bear in mind that the Ti2 frame may have some extra dichroics in the upper and lower turrets.
+
+To confirm which filters are in use, short of physically checking the labels on the filters, you can check the configuration of filter wheels in NIS-elements. When the system was first installed the filters should have been manually entered into the hardware configuration definition within NIS-elements.
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/NIS-elements-filters.png" width="300" height="225">
 
 ### dOPM emission filters
+
+As of 2023/02/26 the filter pairs regarded as optimal in the dOPM path are the following:
+
 Excitation/Emission channels |  
 -- | --
 Ex (nm) | Em (nm) | FPs with good match
@@ -21,4 +28,6 @@ Ex (nm) | Em (nm) | FPs with good match
 515 | FF01-542/20 | YFP
 561 | FF01-609/54 | tdTomato
 642 | FF01-697/58 | iRFP
+
+Note that each system might have extra or different filters and these can be accessed via the nis elements software as shown in the screenshot above.
 
