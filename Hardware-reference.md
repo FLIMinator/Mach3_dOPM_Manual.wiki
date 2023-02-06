@@ -28,8 +28,43 @@ To confirm which filters are in use, short of physically checking the labels on 
 
 ### Nikon Ti2 Frame filter cubes
 
-### dOPM emission filters
+For the Nikon frame there is a lower and upper filter cube turret. For future upgrades there is a mirror in the upper turret. For the lower turret one of the following filter cubes is removed (probably the DAPI - check system setup) to allow clear path to dOPM optics.
 
+#### Lower Filter Cube Turret
+
+- MXR00303 DAPI-5060C Filter Cube
+Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60
+DAPI, Hoechst, AMCA, BFP, Alexa Fluor 350 For Higher Brightness
+
+- MXR00304 CFP-2432C Filter Cube
+CFP-2432C Filter Cube consisting of Exciter EX438/24, Dichroic DM458,
+Emitter BA483/32. Replaces MBE43110 (CFP HQ)
+
+- MXR00306 GFP-1828A Filter Cube
+Excitation: EX 482/18 Dicroic Mirror DM 495 Barrier Filter: BA 520/28
+GFP, eGFP, DiO, Cy2, YOYO-1, YO-PRO-1 For Higher Contrast
+
+- MXR00310 YFP-2427B Filter Cube
+YFP-2427C Filter Cube consisting of Exciter EX500/24, Dichroic DM520,
+Emitter BA542/27. Replaces MBE44900 (YFP HQ)
+
+- MXR00313 TXRED-4040C Filter Cube
+Excitation: EX 562/40 Dicroic Mirror DM 593 Barrier Filter: BA 624/40
+Texas Red, Cy3.5, 5-ROX, Mitotracker Red, Alexa Fluor 568, Alexa Fluor
+594
+
+- MXR00315 Cy5-4040C Filter Cube 1
+Excitation: EX 628/40 Dicroic Mirror DM 660 Barrier Filter: BA 692/40
+Cy5, APC, DiD, Alexa Fluor 647, Alexa Fluor 660
+
+
+#### Upper Filter Cube Turret
+
+- 1CRP8610 
+P861/100/254 - High quality 100% mirror for switching optical pathways
+(25x40mm)
+
+### dOPM emission filters
 
 As of 2023/02/26 here is a snapshot of filters that should be in each systems Sutter filter wheel.
 
