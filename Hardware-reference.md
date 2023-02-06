@@ -72,7 +72,7 @@ As of 2023/02/26 here is a snapshot of filters that should be in each systems Su
 
 Note that each system might have extra or different filters and these can be accessed via the nis elements software as shown in the screenshot above.
 
-**Imperial  ** |
+Location: Imperial  |
 -- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF02-483/32 | good
@@ -81,7 +81,7 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 561 | FF01-600/52 | good
 642 | FF01-698/70 | good
   |   |  
-Edinburgh |  
+Location: Edinburgh |  
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF01-483/32 | issue with bleedthrough
 445 | FF01-482/18 | good
@@ -90,7 +90,7 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 561 | FF01-609/54 | good
 642 | FF01-697/58 | good
   |   |  
-Crick |  
+Location: Crick |  
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF01-483/32 | good
 445 | FF01-482/18 | good
@@ -100,7 +100,7 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 642 | FF01-697/58 | good
 642 | FF01-698/70 | issue with bleedthrough
   |   |  
-IRB |  
+Location: IRB |  
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF01-483/32 | good
 445 | FF01-482/18 | good
@@ -109,7 +109,7 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 561 | FF01-609/54 | good
 642 | FF01-697/58 | good
   |   |  
-ICR |  
+Location: ICR |  
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF01-483/32 | good
 445 | FF01-482/18 | good
