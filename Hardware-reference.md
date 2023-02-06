@@ -72,7 +72,7 @@ As of 2023/02/26 here is a snapshot of filters that should be in each systems Su
 
 Note that each system might have extra or different filters and these can be accessed via the nis elements software as shown in the screenshot above.
 
-Location: Imperial  |
+Location: Imperial |
 -- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF02-483/32 | good
