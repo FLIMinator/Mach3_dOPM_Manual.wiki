@@ -28,7 +28,10 @@ To confirm which filters are in use, short of physically checking the labels on 
 
 ### dOPM emission filters
 
-As of 2023/02/26 the filter pairs regarded as optimal in the dOPM path are the following:
+
+As of 2023/02/26 here is a snapshot of filters that should be in each systems Sutter filter wheel.
+
+Note that each system might have extra or different filters and these can be accessed via the nis elements software as shown in the screenshot above.
 
 Imperial |  
 -- | --
@@ -77,5 +80,4 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 642 | FF01-697/58 | good
 
 
-Note that each system might have extra or different filters and these can be accessed via the nis elements software as shown in the screenshot above.
 
