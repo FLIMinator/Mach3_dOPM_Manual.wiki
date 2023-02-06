@@ -2,7 +2,7 @@
 
 ## Photo of system
 
-![IRB system photo]<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png" width="488" height="357">
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png" width="488" height="357">
 ## Diagram
 
 ## Parts List
