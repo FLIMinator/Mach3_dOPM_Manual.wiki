@@ -12,7 +12,7 @@ photo of dOPM optics at IRB in 2022.
 
 ## Diagram
 
-<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="80" height="480">
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="800" height="480">
 
 diagram from NIS-Elements showing how the hardware components are connected.
 
