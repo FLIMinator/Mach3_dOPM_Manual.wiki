@@ -8,7 +8,11 @@
 
 ## Parts List
 
-# dOPM emission filters
+### filters in NIS-Elements
+
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/NIS-elements-filters.png" width="300" height="225">
+
+### dOPM emission filters
 Excitation/Emission channels |  
 -- | --
 Ex (nm) | Em (nm) | FPs with good match
