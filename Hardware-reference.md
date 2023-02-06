@@ -14,6 +14,8 @@ photo of dOPM optics at IRB in 2022.
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="900" height="540">
 
+diagram from NIS-Elements showing how the hardware components are connected.
+
 ## Parts List
 
 ### Determining filter setup within NIS-Elements
