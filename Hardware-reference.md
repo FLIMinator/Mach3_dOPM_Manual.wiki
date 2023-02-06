@@ -2,10 +2,6 @@
 ## Diagram
 ## Parts List
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 Excitation/Emission channels |  
 -- | --
 Ex (nm) | Em (nm) | FPs with good match
@@ -15,6 +11,3 @@ Ex (nm) | Em (nm) | FPs with good match
 561 | FF01-609/54 | tdTomato
 642 | FF01-697/58 | iRFP
 
-<!--EndFragment-->
-</body>
-</html>
