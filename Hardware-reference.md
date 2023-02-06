@@ -26,6 +26,8 @@ To confirm which filters are in use, short of physically checking the labels on 
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/NIS-elements-filters.png" width="300" height="225">
 
+### Nikon Ti2 Frame filter cubes
+
 ### dOPM emission filters
 
 
