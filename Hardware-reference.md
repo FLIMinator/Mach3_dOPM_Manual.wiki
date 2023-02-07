@@ -28,7 +28,7 @@ To confirm which filters are in use, short of physically checking the labels on 
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/NIS-elements-filters.png" width="300" height="225">
 
-From the screenshot you can see an upper turret, lower turret. Also, 'Filter A' which refers to the filters that are in the Shutter filter wheel use in the dOPM detection path.
+From the screenshot you can see an upper turret, lower turret. Also, 'Filter A' which refers to the filters that are in the Sutter filter wheel use in the dOPM detection path.
 
 ### Nikon Ti2 Frame filter cubes
 
