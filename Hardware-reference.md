@@ -59,12 +59,12 @@ Comment TS: is it possible to make a table here instead to provide an easier ove
 Edinburgh |  
 -- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
-445 | FF01-483/32 | issue with bleedthrough
-445 | FF01-482/18 | good
-488 | FF01-525/45 | good
-515 | FF01-542/20 | good
-561 | FF01-609/54 | good
-642 | FF01-697/58 | good
+MXR00303 DAPI-5060C Filter Cube | FF01-483/32 | issue with bleedthrough
+MXR00304 CFP-2432C Filter Cube | FF01-482/18 | good
+MXR00306 GFP-1828A Filter Cube | FF01-525/45 | good
+MXR00310 YFP-2427B Filter Cube | FF01-542/20 | good
+MXR00313 TXRED-4040C Filter Cube | FF01-609/54 | good
+MXR00315 Cy5-4040C Filter Cube 1 | FF01-697/58 | good
 
 - MXR00303 DAPI-5060C Filter Cube
 Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60
