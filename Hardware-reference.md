@@ -81,6 +81,7 @@ Note that each system might have extra or different filters and these can be acc
 Imperial |  
 -- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
+-- | --
 445 | FF02-483/32 | good
 488 | FF03-525/50 | good
 515 | FF01-542/20 | good
