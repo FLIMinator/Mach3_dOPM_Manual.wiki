@@ -55,7 +55,7 @@ https://downloads.microscope.healthcare.nikon.com/phase4/literature/Brochures/Ti
 
 Comment TS: is it possible to make a table here instead to provide an easier overview?
 
-Lower Filter Cube Turret |  
+|Lower Filter Cube Turret |  
 -- | --
 Cube name | Description |
 MXR00303 DAPI-5060C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
@@ -65,7 +65,7 @@ MXR00310 YFP-2427B Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Bar
 MXR00313 TXRED-4040C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00315 Cy5-4040C Filter Cube  | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 
-Upper Filter Cube Turret | 
+|Upper Filter Cube Turret | 
 -- | -- 
 Cube name | Description |
 -- | --
