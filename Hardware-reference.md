@@ -64,7 +64,7 @@ MXR00306 GFP-1828A Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Bar
 MXR00310 YFP-2427B Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00313 TXRED-4040C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00315 Cy5-4040C Filter Cube  | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
-
+| |
 |Upper Filter Cube Turret | 
 -- | -- 
 Cube name | Description |
@@ -81,7 +81,6 @@ Note that each system might have extra or different filters and these can be acc
 Imperial |  
 -- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
--- | --
 445 | FF02-483/32 | good
 488 | FF03-525/50 | good
 515 | FF01-542/20 | good
