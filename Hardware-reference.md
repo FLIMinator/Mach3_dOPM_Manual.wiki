@@ -45,6 +45,8 @@ Comment TS: a brief explanation about the function of the lower and upper filter
 
 For the Nikon frame there is a lower and upper filter cube turret. For future upgrades there is a mirror in the upper turret. For the lower turret one of the following filter cubes is removed (probably the DAPI - check system setup) to allow clear path to dOPM optics.
 
+Upper and lower turrets for filter wheel - we only use the lower one in the current implementation. For the upper turret there should be no filters or mirrors in the current implementation. 
+
 Called the 'Stage up kit' the version of the Nikon Eclipse Ti2-E frame we have has this which allows for an additional filter cube wheel to combine more light-paths. For our purposes this is for future upgrades and not currently being used.
 
 https://downloads.microscope.healthcare.nikon.com/phase4/literature/Brochures/Ti2_2CE-MPOH-1.pdf
