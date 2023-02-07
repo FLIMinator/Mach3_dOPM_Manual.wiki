@@ -19,11 +19,16 @@ photo of dOPM optics at IRB in 2022.
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/photo_of_dOPM_optics.JPG"  width="300" height="400">
 
-## Diagram
+## Diagram of devices from NIS-Elements
 
-<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/Devices_tab.PNG" width="264" height="550">
+The easiest way I can think of solving this is using the [tables](https://help.github.com/articles/organizing-information-with-tables/) included in GitHub's flavored markdown.
 
-<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="800" height="480">
+To your specific example it would look something like this:
+
+Device Manager in Device Tab |  Device Manager
+:-------------------------:|:-------------------------:
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/Devices_tab.PNG" width="264" height="550">  |  <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="800" height="480">
+
 
 Diagram from NIS-Elements showing how the hardware components are connected.
 
