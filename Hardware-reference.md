@@ -63,7 +63,7 @@ MXR00304 CFP-2432C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Bar
 MXR00306 GFP-1828A Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00310 YFP-2427B Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00313 TXRED-4040C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
-MXR00315 Cy5-4040C Filter Cube 1 | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
+MXR00315 Cy5-4040C Filter Cube  | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 
 #### Upper Filter Cube Turret
 
