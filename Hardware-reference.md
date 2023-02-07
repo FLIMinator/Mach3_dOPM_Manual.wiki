@@ -28,13 +28,15 @@ To confirm which filters are in use, short of physically checking the labels on 
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/NIS-elements-filters.png" width="300" height="225">
 
-From the screenshot you can see an upper turret, lower turret. Also, 'Filter A' which refers to the filters that are in the Sutter filter wheel use in the dOPM detection path.
+From the screenshot you can see an upper turret, lower turret. Also, 'Filter A' which refers to the filters that are in the Shutter filter wheel use in the dOPM detection path.
 
 ### Nikon Ti2 Frame filter cubes
 
 For the Nikon frame there is a lower and upper filter cube turret. For future upgrades there is a mirror in the upper turret. For the lower turret one of the following filter cubes is removed (probably the DAPI - check system setup) to allow clear path to dOPM optics.
 
 #### Lower Filter Cube Turret
+
+Comment TS: is it possible to make a table here instead to provide an easier overview?
 
 - MXR00303 DAPI-5060C Filter Cube
 Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60
