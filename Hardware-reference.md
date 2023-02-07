@@ -55,41 +55,15 @@ https://downloads.microscope.healthcare.nikon.com/phase4/literature/Brochures/Ti
 
 Comment TS: is it possible to make a table here instead to provide an easier overview?
 
-
-Edinburgh |  
+Lower Filter Cube Turret |  
 -- | --
-Filter Matched Ex (nm) | Em (nm) |
+Filter Matched Ex (nm) | Description |
 MXR00303 DAPI-5060C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00304 CFP-2432C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00306 GFP-1828A Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00310 YFP-2427B Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00313 TXRED-4040C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00315 Cy5-4040C Filter Cube 1 | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
-
-- MXR00303 DAPI-5060C Filter Cube
-Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60
-DAPI, Hoechst, AMCA, BFP, Alexa Fluor 350 For Higher Brightness
-
-- MXR00304 CFP-2432C Filter Cube
-CFP-2432C Filter Cube consisting of Exciter EX438/24, Dichroic DM458,
-Emitter BA483/32. Replaces MBE43110 (CFP HQ)
-
-- MXR00306 GFP-1828A Filter Cube
-Excitation: EX 482/18 Dicroic Mirror DM 495 Barrier Filter: BA 520/28
-GFP, eGFP, DiO, Cy2, YOYO-1, YO-PRO-1 For Higher Contrast
-
-- MXR00310 YFP-2427B Filter Cube
-YFP-2427C Filter Cube consisting of Exciter EX500/24, Dichroic DM520,
-Emitter BA542/27. Replaces MBE44900 (YFP HQ)
-
-- MXR00313 TXRED-4040C Filter Cube
-Excitation: EX 562/40 Dicroic Mirror DM 593 Barrier Filter: BA 624/40
-Texas Red, Cy3.5, 5-ROX, Mitotracker Red, Alexa Fluor 568, Alexa Fluor
-594
-
-- MXR00315 Cy5-4040C Filter Cube 1
-Excitation: EX 628/40 Dicroic Mirror DM 660 Barrier Filter: BA 692/40
-Cy5, APC, DiD, Alexa Fluor 647, Alexa Fluor 660
 
 #### Upper Filter Cube Turret
 
