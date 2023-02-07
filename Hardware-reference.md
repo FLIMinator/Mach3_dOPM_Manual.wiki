@@ -65,7 +65,7 @@ MXR00310 YFP-2427B Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Bar
 MXR00313 TXRED-4040C Filter Cube | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 MXR00315 Cy5-4040C Filter Cube  | Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60|
 
-Upper Filter Cube Turret | 
+Upper Filter Cube Turret |  
 -- | --
 Cube name | Description |
 1CRP8610 | P861/100/254, High quality 100% mirror for switching optical pathways (25x40mm)|
