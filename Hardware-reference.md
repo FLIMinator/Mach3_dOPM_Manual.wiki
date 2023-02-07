@@ -1,5 +1,14 @@
 [Mach3Manual](https://github.com/FLIMinator/Mach3Manual/wiki#mach3-dopm_manual): Editing Hardware Reference
 
+## Introduction
+
+The dOPM system described in this manual is based on an Eclipse Ti2-E which is the motorised version of the Eclipse Ti2-E series.
+
+In particular each system comes with a hardcopy of the Nikon Eclipse Ti2-E manual. Also check the online resources:
+
+https://www.microscope.healthcare.nikon.com/products/inverted-microscopes/eclipse-ti2-series
+https://www.microscope.healthcare.nikon.com/resources
+
 ## Photo of system
 
 photo of system at IRB in 2022.
