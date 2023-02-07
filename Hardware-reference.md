@@ -27,6 +27,10 @@ diagram from NIS-Elements showing how the hardware components are connected.
 
 Comment TS: Could you maybe include how to get to this panel in the software?
 
+Called the 'Stage up kit' the version of the Nikon Eclipse Ti2-E frame we have has this which allows for an additional filter cube wheel to combine more light-paths. For our purposes this is for future upgrades and not currently being used.
+
+https://downloads.microscope.healthcare.nikon.com/phase4/literature/Brochures/Ti2_2CE-MPOH-1.pdf
+
 ## Parts List
 
 ### Determining filter setup within NIS-Elements
