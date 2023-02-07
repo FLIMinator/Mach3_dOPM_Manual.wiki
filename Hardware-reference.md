@@ -21,7 +21,7 @@ photo of dOPM optics at IRB in 2022.
 
 ## Diagram of devices from NIS-Elements
 
-Device Manager in Device Tab |  Device Manager
+click Device Manager in Device Tab |  Device Manager
 :-------------------------:|:-------------------------:
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/Devices_tab.PNG" width="264" height="550">  |  <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/nis-device-manager-hardware_dopm.PNG" width="800" height="480">
 
