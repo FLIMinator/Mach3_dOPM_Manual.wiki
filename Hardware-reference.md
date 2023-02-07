@@ -65,7 +65,6 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 515 | FF01-542/20 | good
 561 | FF01-609/54 | good
 642 | FF01-697/58 | good
-  |   |  
 
 - MXR00303 DAPI-5060C Filter Cube
 Excitation: EX 377/50 Dicroic Mirror DM 409 Barrier Filter: BA 447/60
