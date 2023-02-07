@@ -55,7 +55,9 @@ https://downloads.microscope.healthcare.nikon.com/phase4/literature/Brochures/Ti
 
 Comment TS: is it possible to make a table here instead to provide an easier overview?
 
+
 Edinburgh |  
+-- | --
 Filter Matched Ex (nm) | Em (nm) | Performance
 445 | FF01-483/32 | issue with bleedthrough
 445 | FF01-482/18 | good
