@@ -32,6 +32,8 @@ From the screenshot you can see an upper turret, lower turret. Also, 'Filter A' 
 
 ### Nikon Ti2 Frame filter cubes
 
+Comment TS: a brief explanation about the function of the lower and upper filter would be nice at this section (or a hyperlink to the respective page)
+
 For the Nikon frame there is a lower and upper filter cube turret. For future upgrades there is a mirror in the upper turret. For the lower turret one of the following filter cubes is removed (probably the DAPI - check system setup) to allow clear path to dOPM optics.
 
 #### Lower Filter Cube Turret
