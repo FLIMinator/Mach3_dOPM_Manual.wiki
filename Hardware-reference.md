@@ -68,7 +68,7 @@ MXR00315 Cy5-4040C Filter Cube  | Excitation: EX 377/50 Dicroic Mirror DM 409 Ba
 Upper Filter Cube Turret | 
 -- | --
 Cube name | Description |
-1CRP8610 | P861/100/254 - High quality 100% mirror for switching optical pathways (25x40mm)|
+1CRP8610 | P861/100/254, High quality 100% mirror for switching optical pathways (25x40mm)|
 
 ### dOPM emission filters
 
