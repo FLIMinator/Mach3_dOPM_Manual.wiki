@@ -11,12 +11,10 @@ https://www.microscope.healthcare.nikon.com/resources
 
 ## Photo of system
 
-photo of system at IRB in 2022.
+photo of system at IRB in 2022|  photo of dOPM optics at IRB in 2022
+:-------------------------:|:-------------------------:
 
-<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png" width="488" height="357">
-
-photo of dOPM optics at IRB in 2022.
-
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png" width="488" height="357"> |
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/photo_of_dOPM_optics.JPG"  width="300" height="400">
 
 ## Diagram of devices from NIS-Elements
