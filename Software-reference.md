@@ -3,7 +3,7 @@
 The hardware control is based around Nikons NIS-Elements software.
 https://www.microscope.healthcare.nikon.com/products/software/nis-elements
 
-I've uploaded the pdf manual for the version we use. Also the software comes with a help tool that you should become familiar with when learning how to use the system as all definitions are provided through this.
+I've uploaded the [pdf manual](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/commercial_manuals/user_guide_nis-elements_ar.pdf) for the version we use. Also the software comes with a help tool that you should become familiar with when learning how to use the system as all definitions are provided through this.
 
 [Mach3Manual](https://github.com/FLIMinator/Mach3Manual): Software reference
 * [Getting Started](https://github.com/FLIMinator/Mach3Manual/wiki/Getting-Started)
