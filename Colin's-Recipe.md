@@ -12,6 +12,13 @@ This document will link to other pages with more detail on each topic.
 * [Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
 * [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
+### Maintenance
+   * keeping camera cooling unit sterile (and working)
+   * cleaning stage insert
+   * cleaning water immersion objective
+   * checking omicron laser powers
+   * bubbles in water immersion
+
 ### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
@@ -33,19 +40,19 @@ This document will link to other pages with more detail on each topic.
 
    * **NIS-elements configuration checklist**
  
-   * **stuff to do hopefully once a month orc less**
+   * **Once a month orc less**
        * calibrate the O2 heater
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
 
-   * **stuff to do week(s) in advance of time critical work**
+   * **Week(s) in advance of time critical work**
        * check stock of beads
        * check stock of suitable sample holder e.g. multi-well plates
        * check stock of gel for 3D assays e.g. matrigel
        * if using CO2 cylinders check if they need replacing
        * design dOPM experiment + preliminaries
 
-   * **stuff to do the day before**
+   * **The day before**
        * turn on okolab enclosure environment control
        * turn on all hardware - except lasers & water immersion
        * check hard disk space    
@@ -53,12 +60,17 @@ This document will link to other pages with more detail on each topic.
        * check gas humidifier reservoir
        * check camera cooling system reservoir 
 
-   * **stuff to do on the day**
+   * **ON the day**
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
 ### Acquisition checklist
 
+before putting sample on:
+   * wipe bottom of sample
+   * clean objective
+   * clean stage insert
+   
    1. dry step with low mag, air objectives, 4x/10x/20x
       * prefind organoids JOBS script etc
       * collect widefield brightfield/epifluorescence JOBS script etc
