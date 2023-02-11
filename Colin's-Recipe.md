@@ -83,7 +83,7 @@ This document will link to other pages with more detail on each topic.
    * CoolLED epifluorescence box
    * okolab enclosure environment control
    * sutter filter wheel
-   * normally always left on
+   * **normally always left on**
       * remote refocus objective heater 
       * picomotors for controlling light-sheet mirrors
       * pimag linear actuator for scanning dOPM remote refocus mirrors
