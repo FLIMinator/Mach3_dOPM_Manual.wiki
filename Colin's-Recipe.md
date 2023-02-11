@@ -15,16 +15,17 @@
    * excel platemap - link to template provided here xxxx
 
 * setting up system checklist 
+
    * stuff to do hopefully once
        * calibrate the O2 heater
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
-       * 
+
    * stuff to do the day before
-       * turn on okolab enclosure #Comment TS: how often do you calibrate it?#
-       * turn on gas #Comment TS: What is the reason for this? If there are no cells I don't need CO2. The space that actually receives CO2 is tiny, so it should be filled quite quickly after entering the cells#
+       * turn on okolab enclosure see link xxxx i.e. how often to calibrate
        * turn on all hardware - except lasers & water immersion
        * check hard disk space     
+
    * stuff to do on the day 
        * turn on lasers & water immersion #Comment TS: any recommendation on the minimum time the lasers need to be on before starting?#
 * acquisition recipe summary
