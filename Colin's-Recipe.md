@@ -1,5 +1,6 @@
 # Summary document 
-laser beam blah blah
+
+This document will link to other pages with more detail on each topic.
 
 * [feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
 * [Which water and when?](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#which-water-and-when)
