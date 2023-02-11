@@ -3,6 +3,16 @@ laser beam blah blah
 
 [feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
 
+[Which water and when?](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#which-water-and-when)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#potential-preliminary-investigations)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#dopm-assay-design)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-recipe-summary)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
+(https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
+
 ### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
