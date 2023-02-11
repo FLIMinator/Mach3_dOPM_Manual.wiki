@@ -1,22 +1,15 @@
 # Summary document 
 laser beam blah blah
 
-[feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
-
-[Which water and when?](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#which-water-and-when)
-
-[Potential preliminary investigations](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#potential-preliminary-investigations)
-
-[dOPM assay design](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#dopm-assay-design)
-[Setting up system checklist ](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
-
-[Acquisition summary](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-summary)
-
-[Starting-up/shutting down checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
-
-[Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
-
-[Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
+* [feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
+* [Which water and when?](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#which-water-and-when)
+* [Potential preliminary investigations](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#potential-preliminary-investigations)
+* [dOPM assay design](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#dopm-assay-design)
+* [Setting up system checklist ](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
+* [Acquisition summary](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-summary)
+* [Starting-up/shutting down checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
+* [Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
+* [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
 ### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
