@@ -12,6 +12,8 @@ This document will link to other pages with more detail on each topic.
 * [Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
 * [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
+***
+
 ### Maintenance
    * keeping camera cooling unit sterile (and working)
    * cleaning stage insert
@@ -19,10 +21,14 @@ This document will link to other pages with more detail on each topic.
    * checking omicron laser powers
    * bubbles in water immersion
 
+***
+
 ### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
+
+***
 
 ### Potential preliminary investigations
    * wide-field transillumination or epifluorescence single point or time-lapse
@@ -30,11 +36,15 @@ This document will link to other pages with more detail on each topic.
    * confocal microscopy
    * single view dOPM
 
+***
+
 ### dOPM assay design
    * #1.5 coverslip bottom
    * organoid wells
    * beads in same gel type as sample
    * excel plate-map
+
+***
 
 ### Setting up system checklist 
 
@@ -64,6 +74,8 @@ This document will link to other pages with more detail on each topic.
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
+***
+
 ### Acquisition checklist
 
 before putting sample on:
@@ -84,6 +96,8 @@ before putting sample on:
       * collect widefield brightfield/epifluorescence JOBS script etc
       * acquisition JOBS script etc
 
+***
+
 ### Starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
    * dOPM camera water cooling, check reservoir
@@ -102,6 +116,8 @@ before putting sample on:
       * microscope control box
       * XY stage
 
+***
+
 ### Data checklist
 
 1. Before experiment
@@ -119,13 +135,18 @@ before putting sample on:
    * backup data
    * start processing data
 
+***
+
 ### Computer checklist
 explore this stuff week before time critical experiments as software updates can be problematic (but are often required)
    * windows updates
    * nikon nis-elements updates
    * camera driver updates
+
+***
   
-   
 # Feedback on this document
 
 Put feedback here as markdown structure gets a bit messy if annotating the above text directly
+
+***
