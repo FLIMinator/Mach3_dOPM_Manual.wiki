@@ -6,6 +6,7 @@
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
+
 * potential preliminary investigations
    * wide-field transillumination or epifluorescence single point or time-lapse
    * fixed samples
@@ -20,18 +21,23 @@
 
 * setting up system checklist 
 
-   * stuff to do hopefully once
+   * stuff to do hopefully once a month or less
        * calibrate the O2 heater
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
 
    * stuff to do the day before
-       * turn on okolab enclosure see link xxxx i.e. how often to calibrate
+       * turn on okolab enclosure environment control see link xxxx i.e. how often to calibrate
        * turn on all hardware - except lasers & water immersion
-       * check hard disk space     
+       * check hard disk space    
+       * check water immersion reservoir
+       * check gas humidifier reservoir
+       * check camera cooling system reservoir 
 
    * stuff to do on the day 
-       * turn on lasers & water immersion #Comment TS: any recommendation on the minimum time the lasers need to be on before starting?#
+       * turn on lasers, allocate an hour warm-up at least
+       * water immersion
+
 * acquisition recipe summary
    * prefind organoids
        * think about using widefield transillumination or epifluorescence. The former works well and is fast and gentle.
