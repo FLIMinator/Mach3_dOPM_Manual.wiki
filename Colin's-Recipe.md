@@ -48,7 +48,7 @@
 
 * acquisition recipe summary
 
-   1. dry step with low mag, air objectives, 4x/10x/20x:
+   1. dry step with low mag, air objectives, 4x/10x/20x
 
       * prefind organoids
       * collect widefield brightfield/epifluorescence JOBS script
