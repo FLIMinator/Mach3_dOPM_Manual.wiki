@@ -25,7 +25,7 @@ _Feedback?_
    * bubbles in water immersion
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -35,7 +35,7 @@ _Feedback?_
    * distilled water for dOPM camera water cooling system
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -46,7 +46,7 @@ _Feedback?_
    * single view dOPM
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -57,7 +57,7 @@ _Feedback?_
    * excel plate-map
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -90,7 +90,7 @@ _Feedback?_
        * water immersion, submerge objective so water at tip hour before imaging beads
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -115,7 +115,7 @@ before putting sample on:
       * acquisition JOBS script etc
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -138,7 +138,7 @@ before putting sample on:
       * XY stage
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -160,7 +160,7 @@ before putting sample on:
    * start processing data
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
 
@@ -171,7 +171,7 @@ explore this stuff week before time critical experiments as software updates can
    * camera driver updates
 
 ***
-**Feedback?:**
+_Feedback?_
 
 ***
   
