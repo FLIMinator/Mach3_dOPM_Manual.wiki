@@ -13,7 +13,7 @@ This document will link to other pages with more detail on each topic.
 * [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -25,7 +25,7 @@ This document will link to other pages with more detail on each topic.
    * bubbles in water immersion
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -35,7 +35,7 @@ This document will link to other pages with more detail on each topic.
    * distilled water for dOPM camera water cooling system
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -46,7 +46,7 @@ This document will link to other pages with more detail on each topic.
    * single view dOPM
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -57,7 +57,7 @@ This document will link to other pages with more detail on each topic.
    * excel plate-map
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -90,7 +90,7 @@ This document will link to other pages with more detail on each topic.
        * water immersion, submerge objective so water at tip hour before imaging beads
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -115,7 +115,7 @@ before putting sample on:
       * acquisition JOBS script etc
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -138,7 +138,7 @@ before putting sample on:
       * XY stage
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -160,7 +160,7 @@ before putting sample on:
    * start processing data
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
 
@@ -171,7 +171,7 @@ explore this stuff week before time critical experiments as software updates can
    * camera driver updates
 
 ***
-### Feedback goes here:
+**Feedback?:**
 
 ***
   
