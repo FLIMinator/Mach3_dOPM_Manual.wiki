@@ -3,12 +3,12 @@
 ## summary
 blah blah
 
-### which water and when?
+### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
 
-### potential preliminary investigations to shape dOPM experiment design
+### potential preliminary investigations
    * wide-field transillumination or epifluorescence single point or time-lapse
    * fixed samples
    * confocal microscopy
