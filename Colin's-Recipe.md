@@ -61,5 +61,11 @@
       * collect widefield brightfield/epifluorescence JOBS script
       * starting acquisition JOBS script
 
-* shutting down checklist
+* starting-up/shutting down checklist
+   * cameras
+   * lasers
+   * water immersion pump
+   * CO2
+   * XY-stage
+   
 
