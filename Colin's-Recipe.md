@@ -20,6 +20,8 @@
    * excel plate-map
 
 * setting up system checklist 
+
+   * NIS-elements configuration checklist
  
    * stuff to do hopefully once a month orc less
        * calibrate the O2 heater
@@ -42,14 +44,22 @@
 
    * stuff to do on the day 
        * turn on lasers, allocate an hour warm-up at least
-       * water immersion
+       * water immersion, submerge objective so water at tip hour before imaging beads
 
 * acquisition recipe summary
-   * prefind organoids
-   * setting up 60x water immersion correction collar
-   * setting up light-sheet co-alignment with dOPM image plane
-   * adjusting focus on prefind list
-   * starting acquisition
+
+   1. dry step with low mag, air objectives, 4x/10x/20x:
+
+      * prefind organoids
+      * collect widefield brightfield/epifluorescence JOBS script
+
+   2. wet step with water immersion 60x
+
+      * setting up 60x water immersion correction collar
+      * setting up light-sheet co-alignment with dOPM image plane 
+      * adjusting focus on prefind list JOBS script
+      * collect widefield brightfield/epifluorescence JOBS script
+      * starting acquisition JOBS script
 
 * shutting down checklist
 
