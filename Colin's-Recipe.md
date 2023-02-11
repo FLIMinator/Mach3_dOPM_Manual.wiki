@@ -13,7 +13,7 @@ This document will link to other pages with more detail on each topic.
 * [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
 ***
-### Feedback goes here
+### Feedback goes here:
 
 ***
 
@@ -24,7 +24,8 @@ This document will link to other pages with more detail on each topic.
    * checking omicron laser powers
    * bubbles in water immersion
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -33,7 +34,8 @@ This document will link to other pages with more detail on each topic.
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -43,7 +45,8 @@ This document will link to other pages with more detail on each topic.
    * confocal microscopy
    * single view dOPM
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -53,7 +56,8 @@ This document will link to other pages with more detail on each topic.
    * beads in same gel type as sample
    * excel plate-map
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -85,7 +89,8 @@ This document will link to other pages with more detail on each topic.
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -109,7 +114,8 @@ before putting sample on:
       * collect widefield brightfield/epifluorescence JOBS script etc
       * acquisition JOBS script etc
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -131,7 +137,8 @@ before putting sample on:
       * microscope control box
       * XY stage
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -152,7 +159,8 @@ before putting sample on:
    * backup data
    * start processing data
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
 
@@ -162,7 +170,8 @@ explore this stuff week before time critical experiments as software updates can
    * nikon nis-elements updates
    * camera driver updates
 
-# Feedback goes here
+***
+### Feedback goes here:
 
 ***
   
