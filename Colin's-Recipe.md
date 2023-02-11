@@ -50,16 +50,17 @@
 
    1. dry step with low mag, air objectives, 4x/10x/20x
 
-      * prefind organoids
-      * collect widefield brightfield/epifluorescence JOBS script
+      * prefind organoids JOBS script etc
+      * collect widefield brightfield/epifluorescence JOBS script etc
 
    2. wet step with water immersion 60x
 
-      * setting up 60x water immersion correction collar
-      * setting up light-sheet co-alignment with dOPM image plane 
-      * adjusting focus on prefind list JOBS script
-      * collect widefield brightfield/epifluorescence JOBS script
-      * starting acquisition JOBS script
+      * setting/checking up 60x water immersion correction collar
+      * setting/checking up light-sheet co-alignment with dOPM image plane 
+      * setting/checking up dOPM view offsets
+      * adjusting focus on prefind list JOBS script etc
+      * collect widefield brightfield/epifluorescence JOBS script etc
+      * starting acquisition JOBS script etc
 
 * starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
@@ -77,6 +78,7 @@
    * sutter filter wheel
    * picomotors for controlling light-sheet mirrors - normally left always on
    * pimag linear actuator for scanning dOPM remote refocus mirrors - normally left always on
+   * remote refocus objective heater - normally left always on
   
    
   
