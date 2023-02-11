@@ -12,6 +12,7 @@ This document will link to other pages with more detail on each topic.
 * [Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
 * [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
+***
 ### Feedback goes here
 
 ***
