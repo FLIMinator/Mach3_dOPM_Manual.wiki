@@ -1,6 +1,8 @@
 # Summary document 
 blah blah
 
+[feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
+
 ### Which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
