@@ -16,8 +16,8 @@
 * dOPM assay design points to consider
    * #1.5 coverslip bottom
    * organoid wells
-   * beads in same gel
-   * excel platemap - link to template provided here xxxx
+   * beads in same gel type as sample
+   * excel plate-map
 
 * setting up system checklist 
  
@@ -33,7 +33,7 @@
        * if using CO2 cylinders check if they need replacing
 
    * stuff to do the day before
-       * turn on okolab enclosure environment control see link xxxx i.e. how often to calibrate
+       * turn on okolab enclosure environment control
        * turn on all hardware - except lasers & water immersion
        * check hard disk space    
        * check water immersion reservoir
