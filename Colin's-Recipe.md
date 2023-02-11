@@ -10,13 +10,11 @@ laser beam blah blah
 [dOPM assay design](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#dopm-assay-design)
 [Setting up system checklist ](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
 
-[Acquisition summary](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-recipe-summary)
+[Acquisition summary](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-summary)
 
 [Starting-up/shutting down checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
 
-[Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
-
-[Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
+[Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
 
 [Computer checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#computer-checklist)
 
