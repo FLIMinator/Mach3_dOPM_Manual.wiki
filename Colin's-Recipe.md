@@ -1,4 +1,4 @@
-# summary document 
+# Summary document 
 blah blah
 
 ### Which water and when?
@@ -6,7 +6,7 @@ blah blah
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
 
-### potential preliminary investigations
+### Potential preliminary investigations
    * wide-field transillumination or epifluorescence single point or time-lapse
    * fixed samples
    * confocal microscopy
@@ -18,7 +18,7 @@ blah blah
    * beads in same gel type as sample
    * excel plate-map
 
-### setting up system checklist 
+### Setting up system checklist 
 
    * NIS-elements configuration checklist
  
@@ -46,7 +46,7 @@ blah blah
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
-### acquisition recipe summary
+### Acquisition recipe summary
 
    1. dry step with low mag, air objectives, 4x/10x/20x
       * prefind organoids JOBS script etc
@@ -61,7 +61,7 @@ blah blah
       * collect widefield brightfield/epifluorescence JOBS script etc
       * acquisition JOBS script etc
 
-### starting-up/shutting down checklist
+### Starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
    * dOPM camera water cooling, check reservoir
    * lasers, turn on at Omicron software, check actually on before assuming they are warming up
@@ -79,7 +79,7 @@ blah blah
    * pimag linear actuator for scanning dOPM remote refocus mirrors - normally left always on
    * remote refocus objective heater - normally left always on
 
-### data checklist
+### Data checklist
 
 1. before experiment
    * clear local storage disk space
@@ -96,7 +96,7 @@ blah blah
    * backup data
    * start processing data
 
-### computer checklist
+### Computer checklist
 explore this stuff week before time critical experiments as software updates can be problematic (but are often required)
    * windows updates
    * nikon nis-elements updates
