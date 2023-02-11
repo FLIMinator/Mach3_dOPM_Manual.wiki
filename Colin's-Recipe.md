@@ -79,16 +79,16 @@ This document will link to other pages with more detail on each topic.
    * water immersion pump, check reservoir
    * CO2, regulator at wall/cylinder, regulator at input to okolabs mixer
    * air pump for 5% CO2
-   * XY-stage - this should be left on 
    * microscope frame
-   * microscope control box - this should be left on
    * CoolLED epifluorescence box
-   * remote refocus objective heater - this should be left on
    * okolab enclosure environment control
    * sutter filter wheel
-   * picomotors for controlling light-sheet mirrors - normally left always on
-   * pimag linear actuator for scanning dOPM remote refocus mirrors - normally left always on
-   * remote refocus objective heater - normally left always on
+   * normally always left on
+      * remote refocus objective heater 
+      * picomotors for controlling light-sheet mirrors
+      * pimag linear actuator for scanning dOPM remote refocus mirrors
+      * microscope control box
+      * XY stage
 
 ### Data checklist
 
