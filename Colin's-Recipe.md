@@ -57,7 +57,7 @@ This document will link to other pages with more detail on each topic.
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
-### Acquisition summary
+### Acquisition checklist
 
    1. dry step with low mag, air objectives, 4x/10x/20x
       * prefind organoids JOBS script etc
@@ -92,7 +92,7 @@ This document will link to other pages with more detail on each topic.
 
 ### Data checklist
 
-1. before experiment
+1. Before experiment
    * clear local storage disk space
 
 2. During experiment
@@ -103,7 +103,7 @@ This document will link to other pages with more detail on each topic.
    * biology notes
    * experiment issue notes
 
-2. after experiment
+2. After experiment
    * backup data
    * start processing data
 
