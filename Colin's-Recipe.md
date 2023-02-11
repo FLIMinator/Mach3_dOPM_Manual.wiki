@@ -1,6 +1,4 @@
-# quick summary of what we do
-
-## summary
+# summary document 
 blah blah
 
 ### Which water and when?
