@@ -12,7 +12,7 @@ blah blah
    * confocal microscopy
    * single view dOPM
 
-### dOPM assay design points to consider
+### dOPM assay design
    * #1.5 coverslip bottom
    * organoid wells
    * beads in same gel type as sample
@@ -27,11 +27,12 @@ blah blah
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
 
-   * stuff to do weeks in advance of time critical work
+   * stuff to do week(s) in advance of time critical work
        * check stock of beads
        * check stock of suitable sample holder e.g. multi-well plates
        * check stock of gel for 3D assays e.g. matrigel
        * if using CO2 cylinders check if they need replacing
+       * design dOPM experiment + preliminaries
 
    * stuff to do the day before
        * turn on okolab enclosure environment control
@@ -48,18 +49,17 @@ blah blah
 ### acquisition recipe summary
 
    1. dry step with low mag, air objectives, 4x/10x/20x
-
       * prefind organoids JOBS script etc
       * collect widefield brightfield/epifluorescence JOBS script etc
 
    2. wet step with water immersion 60x
-
       * setting/checking up 60x water immersion correction collar
       * setting/checking up light-sheet co-alignment with dOPM image plane 
       * setting/checking up dOPM view offsets
+      * image bead volume with dOPM and co-register dOPM views in ImageJ
       * adjusting focus on prefind list JOBS script etc
       * collect widefield brightfield/epifluorescence JOBS script etc
-      * starting acquisition JOBS script etc
+      * acquisition JOBS script etc
 
 ### starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
@@ -78,8 +78,29 @@ blah blah
    * picomotors for controlling light-sheet mirrors - normally left always on
    * pimag linear actuator for scanning dOPM remote refocus mirrors - normally left always on
    * remote refocus objective heater - normally left always on
-  
-   
+
+### data checklist
+
+1. before experiment
+   * clear local storage disk space
+
+2. During experiment
+   * follow a planned directory/file structure
+   * plate-map
+   * metadata
+   * Omicron laser powers recorded
+   * biology notes
+   * experiment issue notes
+
+2. after experiment
+   * backup data
+   * start processing data
+
+### computer checklist
+explore this stuff week before time critical experiments as software updates can be problematic (but are often required)
+   * windows updates
+   * nikon nis-elements updates
+   * camera driver updates
   
    
 
