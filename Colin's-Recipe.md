@@ -31,21 +31,21 @@ This document will link to other pages with more detail on each topic.
 
 ### Setting up system checklist 
 
-   * NIS-elements configuration checklist
+   * **NIS-elements configuration checklist**
  
-   * stuff to do hopefully once a month orc less
+   * **stuff to do hopefully once a month orc less**
        * calibrate the O2 heater
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
 
-   * stuff to do week(s) in advance of time critical work
+   * **stuff to do week(s) in advance of time critical work**
        * check stock of beads
        * check stock of suitable sample holder e.g. multi-well plates
        * check stock of gel for 3D assays e.g. matrigel
        * if using CO2 cylinders check if they need replacing
        * design dOPM experiment + preliminaries
 
-   * stuff to do the day before
+   * **stuff to do the day before**
        * turn on okolab enclosure environment control
        * turn on all hardware - except lasers & water immersion
        * check hard disk space    
@@ -53,7 +53,7 @@ This document will link to other pages with more detail on each topic.
        * check gas humidifier reservoir
        * check camera cooling system reservoir 
 
-   * stuff to do on the day 
+   * **stuff to do on the day**
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
@@ -83,7 +83,7 @@ This document will link to other pages with more detail on each topic.
    * CoolLED epifluorescence box
    * okolab enclosure environment control
    * sutter filter wheel
-   * **normally always left on**
+   * **normally always left on:**
       * remote refocus objective heater 
       * picomotors for controlling light-sheet mirrors
       * pimag linear actuator for scanning dOPM remote refocus mirrors
