@@ -1,5 +1,5 @@
 # Summary document 
-blah blah
+laser beam blah blah
 
 [feedback welcome!](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#feedback-on-this-document)
 
