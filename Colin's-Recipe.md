@@ -2,24 +2,24 @@
 
 ## summary
 
-* which water and when
+### which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
 
-* potential preliminary investigations to shape dOPM experiment design
+### potential preliminary investigations to shape dOPM experiment design
    * wide-field transillumination or epifluorescence single point or time-lapse
    * fixed samples
    * confocal microscopy
    * single view dOPM
 
-* dOPM assay design points to consider
+### dOPM assay design points to consider
    * #1.5 coverslip bottom
    * organoid wells
    * beads in same gel type as sample
    * excel plate-map
 
-* setting up system checklist 
+### setting up system checklist 
 
    * NIS-elements configuration checklist
  
@@ -46,7 +46,7 @@
        * turn on lasers, allocate an hour warm-up at least
        * water immersion, submerge objective so water at tip hour before imaging beads
 
-* acquisition recipe summary
+### acquisition recipe summary
 
    1. dry step with low mag, air objectives, 4x/10x/20x
 
@@ -62,7 +62,7 @@
       * collect widefield brightfield/epifluorescence JOBS script etc
       * starting acquisition JOBS script etc
 
-* starting-up/shutting down checklist
+### starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
    * dOPM camera water cooling, check reservoir
    * lasers, turn on at Omicron software, check actually on before assuming they are warming up
