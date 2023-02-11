@@ -1,6 +1,7 @@
 # quick summary of what we do
 
 ## summary
+blah blah
 
 ### which water and when?
    * type 1 ultra pure mq water in water immersion reservoir
