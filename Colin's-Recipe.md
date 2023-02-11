@@ -1,6 +1,13 @@
 # quick summary of what we do
 
 ## summary
+
+* potential preliminary investigations
+   * wide-field transillumination or epifluorescence single point or time-lapse
+   * fixed samples
+   * confocal microscopy
+   * single view dOPM
+
 * assay design
    * #1.5 coverslip bottom
    * organoid wells
@@ -11,6 +18,7 @@
    * stuff to do hopefully once
        * calibrate the O2 heater
        * calibrate the okolab temperature control
+       * calibrate flow rate of water immersion peristaltic pump
        * 
    * stuff to do the day before
        * turn on okolab enclosure #Comment TS: how often do you calibrate it?#
