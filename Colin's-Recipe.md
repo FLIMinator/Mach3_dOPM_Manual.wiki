@@ -62,7 +62,7 @@
       * starting acquisition JOBS script
 
 * starting-up/shutting down checklist
-   * cameras
+   * cameras, turn on dOPM from power brick outside dOPM enclosure
    * dOPM camera water cooling, check reservoir
    * lasers, turn on at Omicron software, check actually on before assuming they are warming up
    * water immersion pump, check reservoir
@@ -75,6 +75,8 @@
    * remote refocus objective heater - this should be left on
    * okolab enclosure environment control
    * sutter filter wheel
+   * picomotors for controlling light-sheet mirrors - normally left always on
+   * pimag linear actuator for scanning dOPM remote refocus mirrors - normally left always on
   
    
   
