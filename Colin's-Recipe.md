@@ -63,9 +63,20 @@
 
 * starting-up/shutting down checklist
    * cameras
-   * lasers
-   * water immersion pump
-   * CO2
-   * XY-stage
+   * dOPM camera water cooling, check reservoir
+   * lasers, turn on at Omicron software, check actually on before assuming they are warming up
+   * water immersion pump, check reservoir
+   * CO2, regulator at wall/cylinder, regulator at input to okolabs mixer
+   * air pump for 5% CO2
+   * XY-stage - this should be left on 
+   * microscope frame
+   * microscope control box - this should be left on
+   * CoolLED epifluorescence box
+   * remote refocus objective heater - this should be left on
+   * okolab enclosure environment control
+   * sutter filter wheel
+  
+   
+  
    
 
