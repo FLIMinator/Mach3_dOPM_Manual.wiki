@@ -4,3 +4,6 @@
 ## computer wont boot
 ## strange background noise
 ## alignment of dOPM optics not right
+## my prefind is not working
+## stage coordinates are not right
+## dOPM dual view bead data cannot be registered
