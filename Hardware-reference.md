@@ -3,7 +3,7 @@
 * [Hardware control](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#hardware-control)
 * [Photo of microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#photo-of-system)
 * [Diagram of hardware from Nikon software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#diagram-of-devices-from-nis-elements)
-* [parts list](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#parts-list)
+* [Hardware List](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#parts-list)
 
 ## Introduction
 
