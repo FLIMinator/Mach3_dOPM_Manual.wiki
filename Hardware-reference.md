@@ -9,11 +9,22 @@ In particular each system comes with a hardcopy of the Nikon Eclipse Ti2-E manua
 https://www.microscope.healthcare.nikon.com/products/inverted-microscopes/eclipse-ti2-series
 https://www.microscope.healthcare.nikon.com/resources
 
+## hardware control
+
+### controlling light-sheet motorised mirrors
+
+### controlling lasers in omicron software
+
+### controlling dOPM refocussing prism mirrors
+
 ## Photo of system
 
 Photo of system at IRB in 2022 |  Photo of dOPM optics at IRB in 2022
 :-------------------------:|:-------------------------:
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/IRB_lab_photo.png" width="488" height="357">  |  <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/hardware_photos/photo_of_dOPM_optics.JPG"  width="300" height="400">
+
+
+
 
 ## Diagram of devices from NIS-Elements
 
@@ -119,13 +130,6 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 561 | FF01-609/54 | good
 642 | FF01-697/58 | good
 
-## hardware control
-
-### controlling light-sheet motorised mirrors
-
-### controlling lasers in omicron software
-
-### controlling dOPM refocussing prism mirrors
 
 ## Starting-up/shutting down checklist
    * cameras, turn on dOPM from power brick outside dOPM enclosure
