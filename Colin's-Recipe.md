@@ -102,16 +102,18 @@ before putting sample on:
    * clean objective
    * clean stage insert
    * no parafilm or tape on the base of the plate 
-   
-Check sample is firmly mounted in stage insert and not loose or jarred.
+_   _
+_Check sample is firmly mounted in stage insert and not loose or jarred._
 
    1. dry step with low mag, air objectives, 4x/10x/20x
       * prefind organoids JOBS script etc
       * collect widefield brightfield/epifluorescence JOBS script etc
 
-Check sample is firmly mounted in stage insert and not loose or jarred. Switching between objectives with long vs short working distance i.e. 20x air and 60x water immersion makes chance of objective hitting sample and displacing it highly likely.
+_Check sample is firmly mounted in stage insert and not loose or jarred. Switching between objectives with long vs short working distance i.e. 20x air and 60x water immersion makes chance of objective hitting sample and displacing it highly likely._
 
-If confident explore using perfect focus when moving across sample with short working distance objective. See NIS-elements methods page.
+_When moving across plate consider retracting objective by reasonable offset to avoid collision if using short working distance objective._
+
+_If confident explore using perfect focus when moving across sample with short working distance objective. See NIS-elements methods page._
 
    2. wet step with water immersion 60x
       * setting/checking up 60x water immersion correction collar
