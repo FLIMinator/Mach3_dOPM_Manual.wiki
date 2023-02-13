@@ -2,7 +2,7 @@
 
 * [Hardware control](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#hardware-control)
 * [Photo of microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#photo-of-system)
-* [Diagram of hardware from Nikon software](Diagram of devices from NIS-Elements
+* [Diagram of hardware from Nikon software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#diagram-of-devices-from-nis-elements)
 ## Introduction
 
 The dOPM system described in this manual is based on an Eclipse Ti2-E which is the motorised version of the Eclipse Ti2-E series.
