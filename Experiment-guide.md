@@ -13,3 +13,5 @@ For a successful dOPM experiment it is important to follow this guide.
 7. Setting up laser powers for dOPM acquisition
 8. Previewing the data
 9. Data organisation
+
+## How to keep track of stage coordinates of well locations
