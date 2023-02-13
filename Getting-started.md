@@ -1,5 +1,7 @@
 # dOPM concept
 
+[dOPM paper](https://opg.optica.org/boe/fulltext.cfm?uri=boe-11-12-7204&id=442746&ibsearch=false)
+
 ## Software requirements
 Need to install:
 * Nikon NIS-Elements
