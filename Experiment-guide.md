@@ -14,4 +14,6 @@ General recipe will merge with Colin's recipe etc soon
 8. Previewing the data
 9. Data organisation
 
+## Plate map
+## Metadata
 ## How to keep track of stage coordinates of well locations
