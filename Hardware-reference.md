@@ -1,7 +1,7 @@
 [Mach3Manual](https://github.com/FLIMinator/Mach3Manual/wiki#mach3-dopm_manual): Editing Hardware Reference
 
 * [Hardware control](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#hardware-control)
-* [Photo of microscope]
+* [Photo of microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#photo-of-system)
 * 
 ## Introduction
 
