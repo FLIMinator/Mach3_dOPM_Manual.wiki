@@ -101,10 +101,17 @@ before putting sample on:
    * wipe bottom of sample
    * clean objective
    * clean stage insert
+   * no parafilm or tape on the base of the plate 
    
+Check sample is firmly mounted in stage insert and not loose or jarred.
+
    1. dry step with low mag, air objectives, 4x/10x/20x
       * prefind organoids JOBS script etc
       * collect widefield brightfield/epifluorescence JOBS script etc
+
+Check sample is firmly mounted in stage insert and not loose or jarred. Switching between objectives with long vs short working distance i.e. 20x air and 60x water immersion makes chance of objective hitting sample and displacing it highly likely.
+
+If confident explore using perfect focus when moving across sample with short working distance objective. See NIS-elements methods page.
 
    2. wet step with water immersion 60x
       * setting/checking up 60x water immersion correction collar
