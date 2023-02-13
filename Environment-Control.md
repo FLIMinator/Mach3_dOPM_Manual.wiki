@@ -1,7 +1,10 @@
 # Introduction
 
 ## Hardware
-### warming up lasers
-### keeping O2 lens stable
+### Laser stability
+### O2 lens thermal stability
 
 ## biology
+### CO2
+### Humidity
+### Temperature
