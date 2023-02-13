@@ -3,7 +3,7 @@ Before any of these experiments [ensure system is aligned](https://github.com/FL
 
 For these experiments you'll need [fluorescent beads embedded in agarose](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Test-Samples). 
 
-Beads need to be on the scale of the [point spread function (PSF) of the microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Measuring-dOPM-optical-performance#theory).
+Beads need to be on the scale of the [point spread function (PSF) of the microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Measuring-dOPM-optical-performance#PSF-theory).
 
 ## Measuring spatial resolution
 
