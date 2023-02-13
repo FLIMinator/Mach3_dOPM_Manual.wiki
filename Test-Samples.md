@@ -10,3 +10,10 @@
 
 ## Spin coated slide
 * Rhodamine 6G dye mixed with polymer
+
+## Agarose
+* ideally not low melting point agarose if working at 37 degrees
+
+## fixed plates
+
+Old fixed samples are useful to test acquisition routines especially with multi-well plates.
