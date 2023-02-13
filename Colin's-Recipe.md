@@ -6,7 +6,7 @@ This document will link to other pages with more detail on each topic. This is v
 * [Which water and when?](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#which-water-and-when)
 * [Potential preliminary investigations](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#potential-preliminary-investigations)
 * [dOPM assay design](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#dopm-assay-design)
-* [Setting up system checklist ](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
+* [Setting up system checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#setting-up-system-checklist)
 * [Acquisition checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#acquisition-summary)
 * [Starting-up/shutting down checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#starting-upshutting-down-checklist)
 * [Data checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe#data-checklist)
@@ -66,7 +66,7 @@ _Feedback/Notes?_
 
    * **NIS-elements configuration checklist**
  
-   * **Once a month orc less**
+   * **Once a month or less**
        * calibrate the O2 heater
        * calibrate the okolab temperature control
        * calibrate flow rate of water immersion peristaltic pump
