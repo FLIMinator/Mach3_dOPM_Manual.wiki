@@ -15,7 +15,7 @@ In particular each system comes with a hardcopy of the Nikon Eclipse Ti2-E manua
 https://www.microscope.healthcare.nikon.com/products/inverted-microscopes/eclipse-ti2-series
 https://www.microscope.healthcare.nikon.com/resources
 
-## hardware control
+## Hardware control
 
 ### Controlling Nikon Ti2-E microscope
 
