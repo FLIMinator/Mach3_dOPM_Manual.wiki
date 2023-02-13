@@ -119,4 +119,10 @@ Filter Matched Ex (nm) | Em (nm) | Performance
 561 | FF01-609/54 | good
 642 | FF01-697/58 | good
 
+## hardware control
 
+### controlling light-sheet motorised mirrors
+
+### controlling lasers in omicron software
+
+### controlling dOPM refocussing prism mirrors
