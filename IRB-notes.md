@@ -1,3 +1,5 @@
+# IRB notes
+
 IRB puts all useful notes here that can be integrated into the main section of the manual with time.
 
 
@@ -8,3 +10,10 @@ IRB puts all useful notes here that can be integrated into the main section of t
 
 [OPM_Temperature calibration.docx](https://github.com/FLIMinator/Mach3_dOPM_Manual/files/10519532/OPM_Temperature.calibration.docx)
 
+# Crick notes
+
+# Imperial notes
+
+# ICR notes
+
+# IGC notes
