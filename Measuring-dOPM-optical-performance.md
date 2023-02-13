@@ -1,4 +1,5 @@
-# Collection of notes
+# Introduction
+
 Before any of these experiments [ensure system is aligned](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Routine-Optical-Alignment).
 
 For these experiments you'll need [fluorescent beads embedded in agarose](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Test-Samples). 
