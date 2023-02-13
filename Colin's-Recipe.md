@@ -102,7 +102,7 @@ before putting sample on:
    * clean objective
    * clean stage insert
    * no parafilm or tape on the base of the plate 
-_   _
+
 _Check sample is firmly mounted in stage insert and not loose or jarred._
 
    1. dry step with low mag, air objectives, 4x/10x/20x
