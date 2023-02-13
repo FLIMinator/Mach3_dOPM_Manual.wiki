@@ -1,4 +1,4 @@
-## beads in gel
-## pollen grains
-## test chart
-## spin coated slide
+## Beads in gel
+## Pollen grains in gel
+## Test chart
+## Spin coated slide
