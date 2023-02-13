@@ -4,6 +4,7 @@
 * [Photo of microscope](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#photo-of-system)
 * [Diagram of hardware from Nikon software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#diagram-of-devices-from-nis-elements)
 * [Hardware List](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#parts-list)
+* [Start-up/shutdown checklist](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#starting-upshutting-down-checklist)
 
 ## Introduction
 
