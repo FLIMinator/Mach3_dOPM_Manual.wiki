@@ -1,4 +1,22 @@
+# Summary
 
+## Starting-up/shutting down checklist
+   * cameras, turn on dOPM from power brick outside dOPM enclosure
+   * dOPM camera water cooling, check reservoir
+   * lasers, turn on at Omicron software, check actually on before assuming they are warming up
+   * water immersion pump, check reservoir
+   * CO2, regulator at wall/cylinder, regulator at input to okolabs mixer
+   * air pump for 5% CO2
+   * microscope frame
+   * CoolLED epifluorescence box
+   * okolab enclosure environment control
+   * sutter filter wheel
+   * **normally always left on:**
+      * remote refocus objective heater 
+      * picomotors for controlling light-sheet mirrors
+      * pimag linear actuator for scanning dOPM remote refocus mirrors
+      * microscope control box
+      * XY stage
 
 | Step| Hardware |Photo |Notes|
 |-----|-----|--------|-|
