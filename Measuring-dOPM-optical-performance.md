@@ -1,7 +1,7 @@
 # Collection of notes
 Before any of these experiments [ensure system is aligned](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Routine-Optical-Alignment).
 
-For these experiments you'll need fluorescent beads embedded in agarose. Beads need to be on the scale of the point spread function of the microscope. [See test sample section.](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Test-Samples)
+For these experiments you'll need [fluorescent beads embedded in agarose](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Test-Samples). Beads need to be on the scale of the point spread function of the microscope.
 
 ## Measuring spatial resolution
 
