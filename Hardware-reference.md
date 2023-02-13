@@ -1,7 +1,8 @@
 [Mach3Manual](https://github.com/FLIMinator/Mach3Manual/wiki#mach3-dopm_manual): Editing Hardware Reference
 
 * [Hardware control](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#hardware-control)
-
+* [Photo of microscope]
+* 
 ## Introduction
 
 The dOPM system described in this manual is based on an Eclipse Ti2-E which is the motorised version of the Eclipse Ti2-E series.
