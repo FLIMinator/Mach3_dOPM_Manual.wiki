@@ -1,4 +1,6 @@
-## Installation
+# dOPM concept
+
+## Software requirements
 Need to install:
 * Nikon NIS-Elements
 * Other software
