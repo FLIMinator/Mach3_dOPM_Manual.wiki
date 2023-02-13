@@ -12,7 +12,7 @@ This wiki is intended to be the main source of documentation both for **users** 
 * [Getting Started](https://github.com/FLIMinator/Mach3Manual/wiki/Getting-Started)
 * [Hardware Reference](https://github.com/FLIMinator/Mach3Manual/wiki/Hardware-Reference)
 * [Colin's Recipe](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Colin's-Recipe)
-* [NIS elements acquisition software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements-acquisition-software)
+* [NIS-elements acquisition software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements-acquisition-software)
 * [Environment Control](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Environment-Control)
 * [Experiment guide](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Experiment-guide)
 * [Routine Optical Alignment](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Routine-Optical-Alignment)
