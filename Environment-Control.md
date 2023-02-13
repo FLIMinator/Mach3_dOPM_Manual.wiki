@@ -4,7 +4,7 @@
 ### Laser stability
 ### O2 lens thermal stability
 
-## biology
+## Biology
 ### CO2
 ### Humidity
 ### Temperature
