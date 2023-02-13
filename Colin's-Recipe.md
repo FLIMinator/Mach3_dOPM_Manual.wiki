@@ -18,11 +18,12 @@ _Feedback/Notes?_
 ***
 
 ### Maintenance
-   * keeping camera cooling unit sterile (and working)
+   * keeping camera cooling unit sterile (and working). We need anti-microbial fluid.
    * cleaning stage insert
    * cleaning water immersion objective
    * checking omicron laser powers
    * bubbles in water immersion
+   * 5% C02 humidifier water reservoir place piece of copper inside to sterilise
 
 ***
 _Feedback/Notes?_
