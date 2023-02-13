@@ -10,7 +10,9 @@ Image a sparse bead sample with dOPM. For spatial resolution [100 nm TetraSpeck 
 
 ## Measuring optical collection efficiency
 
-Image a sparse bead sample with dOPM. For spatial minimal bleaching [200 nm TetraSpeck beads](https://www.thermofisher.com/order/catalog/product/T7280?SID=srch-hj-T7280) are suitable balance between brightness and size.
+[Make sure system is aligned before imaging](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Routine-Optical-Alignment).
+
+Image a sparse bead sample with dOPM. For minimal bleaching [200 nm TetraSpeck beads](https://www.thermofisher.com/order/catalog/product/T7280?SID=srch-hj-T7280) are suitable balance between brightness and size.
 
 ## Theory
 
