@@ -17,13 +17,21 @@ https://www.microscope.healthcare.nikon.com/resources
 
 ## hardware control
 
-### controlling Nikon Ti2-E microscope
+### Controlling Nikon Ti2-E microscope
 
-### controlling light-sheet motorised mirrors
+The motorised Nikon Ti2-E microscope can be controlled with buttons on frame and through NIS-elements. See the following link for a detailed discussion about common routines we use in NIS-elements software.
 
-### controlling lasers in omicron software
+### Controlling light-sheet motorised mirrors
 
-### controlling dOPM refocussing prism mirrors
+We use the Picomotor software to move the mirrors. More details will go here shortly.
+
+### Controlling lasers in omicron software
+
+We use the Omicron control software for low level control of lasers and the NIS-elements software for communicating with the lasers via the DAQ box. More details will go here shortly in addition to common routines we use in NIS-elements software.
+
+### Controlling dOPM refocussing prism mirrors
+
+We use the pikromove software for low level control of the linear actuator that the prism mirrors are mounted on. We use NIS-elements software to communicate with the actuator via the DAQ box. More details will go here shortly in addition to common routines we use in NIS-elements software.
 
 ## Photo of system
 
