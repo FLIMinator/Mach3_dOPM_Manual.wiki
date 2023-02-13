@@ -17,6 +17,7 @@ This wiki is intended to be the main source of documentation both for **users** 
 * [dOPM notes from each institute](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/dOPM-notes-from-each-institute)
 * [NIS elements acquisition software](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements-acquisition-software)
 * [Routine Optical Alignment](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Routine-Optical-Alignment)
+* [Test Samples](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Test-Samples)
 
 ***
 ![Logo](https://github.com/FLIMinator/Mach3Manual/blob/main/Mach3_pic.png)
