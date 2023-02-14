@@ -11,3 +11,13 @@
 Has the sample been displaced by contact with the microscope objective.
 
 ## My sample is unhappy
+* is my imaging media OK
+* is the CO2 humidifier empty/topped up
+* is the CO2 5% and stable - use meter
+* is temperature stable
+* is there an infection
+* phototoxicity
+
+A way to rule out dOPM is to run duplicate assays and keep in your incubator
+
+Also beneficial to collect low res widefield images of wells to get an overview of typical growth 
