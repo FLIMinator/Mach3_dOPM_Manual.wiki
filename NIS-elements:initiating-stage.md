@@ -10,4 +10,4 @@ It's important to run this every time the stage is turned off. This procedure is
 
 ## step 3 - initiate stage
 
-![next click on this](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/Initiate_stage.PNG')
+![next click on this](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/Initiate_stage.PNG)
