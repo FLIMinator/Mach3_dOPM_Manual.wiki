@@ -36,6 +36,7 @@ _Feedback/Notes?_
 ### Which water and when?
 
 Example of a MilliQ machine for Type 1 water
+<img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/bottles.jfif"  width="250" height="350">
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/MQ_dispenser.png"  width="250" height="350">
   
    * type 1 ultra pure mq water in water immersion reservoir
