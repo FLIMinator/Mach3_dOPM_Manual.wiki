@@ -1,8 +1,8 @@
-# Mach3-dOPM_Manual
-
 # Troubleshooting
 
 [See troubleshooting page if something is not working.](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Troubleshooting)
+
+# Mach3-dOPM_Manual
 
 Welcome to the Mach3Manual wiki!
 
