@@ -7,8 +7,8 @@ Whenever stage is power cycled - normally we leave the stage on - [then follow t
 
 Diagnose the problem:
 1. remove dOPM enclosure lid and see if pimag is moving when controlling it in NIS-elements
-2. run the Pikromove software
-3. if Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back.
+2. run the Pikromove software and follow these steps
+3. If Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back and go back to step 2.
 
 ## lasers not turning on
 ## laser power seems to have dropped
