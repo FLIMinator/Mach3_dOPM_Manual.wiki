@@ -25,6 +25,8 @@ Fix the problem:
    2. run the Pikromove software and [follow these steps](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#controlling-dopm-refocussing-prism-mirrors)
    3. If Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back and go back to step
 
+NOTE: if you apply gentle pressure to the pimag translation stage and it stays still it means the servo is on, this is the correct state. When something is not right the pimag translation stage will move freely with gently applied pressure.
+
 ## lasers not turning on
 ## laser power seems to have dropped
 ## nis-elements optical configurations not found
