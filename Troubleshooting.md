@@ -3,6 +3,8 @@ Disconnect stage USB connection and power cycle and restart NIS-elements.
 
 Whenever stage is power cycled - normally we leave the stage on - [then follow these steps to initiate the stage](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements:initiating-stage).
 
+**WARNING: if multiwell plate is not calibrated to the stage you can destroy the microscope. If unsure stop and get help.**
+
 ## pimag/dOPM refocussing actuator is not responding
 
 ### See if Pimag is moving you have following options in NIS-elements
