@@ -34,6 +34,9 @@ _Feedback/Notes?_
 ***
 
 ### Which water and when?
+
+![Example of a MilliQ machine for Type 1 water](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/MQ_dispenser.png)
+
    * type 1 ultra pure mq water in water immersion reservoir
    * type 1 ultra pure mq water in gas humidifier
    * distilled water for dOPM camera water cooling system
