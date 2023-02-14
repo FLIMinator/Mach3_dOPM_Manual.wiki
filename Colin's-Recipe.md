@@ -1,6 +1,8 @@
-# Summary document 
+# Troubleshooting
 
 [See troubleshooting page if something is not working](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Troubleshooting)
+
+# Summary document 
 
 This document will link to other pages with more detail on each topic. This is version 1. Theresa, I will add all the details requested so far :)
 
