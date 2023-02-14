@@ -155,7 +155,7 @@ _Feedback/Notes?_
       * picomotors for controlling light-sheet mirrors
       * pimag linear actuator for scanning dOPM remote refocus mirrors
       * microscope control box
-      * XY stage
+      * [XY stage](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements:initiating-stage)
 
 ***
 _Feedback/Notes?_
