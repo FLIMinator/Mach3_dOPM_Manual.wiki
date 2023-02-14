@@ -1,6 +1,8 @@
 ## stage not connecting in nis-elements
 Disconnect stage USB connection and power cycle and restart NIS-elements
 
+If stage is powercycled - normally we leave the stage on always - then follow [these steps to initiate the stage](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements:initiating-stage)
+
 ## lasers not turning on
 ## laser power seems to have dropped
 ## nis-elements optical configurations not found
