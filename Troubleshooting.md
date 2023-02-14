@@ -7,7 +7,7 @@ Whenever stage is power cycled - normally we leave the stage on - [then follow t
 
 Diagnose the problem:
 1. remove dOPM enclosure lid and see if pimag is moving when controlling it in NIS-elements
-2. run the Pikromove software and [follow these steps](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference)
+2. run the Pikromove software and [follow these steps](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#controlling-dopm-refocussing-prism-mirrors)
 3. If Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back and go back to step 2.
 
 ## lasers not turning on
