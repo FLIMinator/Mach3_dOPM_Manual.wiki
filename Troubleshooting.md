@@ -3,6 +3,13 @@ Disconnect stage USB connection and power cycle and restart NIS-elements.
 
 Whenever stage is power cycled - normally we leave the stage on - [then follow these steps to initiate the stage](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements:initiating-stage).
 
+## pimag/dOPM refocussing actuator is not responding
+
+Diagnose the problem:
+1. remove dOPM enclosure lid and see if pimag is moving when controlling it in NIS-elements
+2. run the Pikromove software
+3. if Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back.
+
 ## lasers not turning on
 ## laser power seems to have dropped
 ## nis-elements optical configurations not found
