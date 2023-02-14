@@ -1,3 +1,6 @@
+## stage not connecting in nis-elements
+Disconnect stage USB connection and power cycle and restart NIS-elements
+
 ## lasers not turning on
 ## laser power seems to have dropped
 ## nis-elements optical configurations not found
