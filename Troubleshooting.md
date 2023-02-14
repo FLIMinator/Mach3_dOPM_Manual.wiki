@@ -7,13 +7,16 @@ Whenever stage is power cycled - normally we leave the stage on - [then follow t
 
 See if Pimag is moving you have following options in NIS-elements:
 
-Use the macro buttons the switch between dOPM view offsets
+Use the macro buttons the switch between dOPM view offsets:
+
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/macro_panel_buttons_dopm_offsets.JPG)
 
-Use the XYZ control tab
+Use the XYZ control tab:
+
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/XYZ_buttons_dopm_offsets.JPG)
 
-Look at the position indicators - e.g. the one at the bottom right of the screen. There are more in XYZ tab.
+Look at the position indicators - e.g. the one at the bottom right of the screen. There are more in XYZ tab:
+
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/XYZ_positions.JPG)
 
 fix the problem:
