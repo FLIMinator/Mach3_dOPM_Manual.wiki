@@ -1,5 +1,5 @@
 ## stage not connecting in nis-elements
-Disconnect stage USB connection and power cycle and restart NIS-elements
+Disconnect stage USB connection and power cycle and restart NIS-elements.
 
 Whenever stage is power cycled - normally we leave the stage on - [then follow these steps to initiate the stage](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/NIS-elements:initiating-stage).
 
