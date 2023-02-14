@@ -5,7 +5,7 @@ Whenever stage is power cycled - normally we leave the stage on - [then follow t
 
 ## pimag/dOPM refocussing actuator is not responding
 
-See if Pimag is moving you have following options in NIS-elements:
+### See if Pimag is moving you have following options in NIS-elements
 
 Use the macro buttons the switch between dOPM view offsets:
 
@@ -19,11 +19,11 @@ Look at the position indicators - e.g. the one at the bottom right of the screen
 
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/XYZ_positions.JPG)
 
-fix the problem:
+Fix the problem:
 
-1. remove dOPM enclosure lid and see if pimag is moving when controlling it in NIS-elements
-2. run the Pikromove software and [follow these steps](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#controlling-dopm-refocussing-prism-mirrors)
-3. If Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back and go back to step 2.
+   1. remove dOPM enclosure lid and see if pimag is moving when controlling it in NIS-elements
+   2. run the Pikromove software and [follow these steps](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Hardware-reference#controlling-dopm-refocussing-prism-mirrors)
+   3. If Pikromove software cannot communicate with Pimag then power cycle the Pimag control box by pulling the cable out of the back and go back to step
 
 ## lasers not turning on
 ## laser power seems to have dropped
