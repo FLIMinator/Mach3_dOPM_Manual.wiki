@@ -9,3 +9,5 @@
 ## dOPM dual view bead data cannot be registered
 ## my position list is not correct
 Has the sample been displaced by contact with the microscope objective.
+
+## My sample is unhappy
