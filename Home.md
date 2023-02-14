@@ -1,5 +1,9 @@
 # Mach3-dOPM_Manual
 
+# Troubleshooting
+
+[See troubleshooting page if something is not working.](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Troubleshooting)
+
 Welcome to the Mach3Manual wiki!
 
 Welcome to the wiki for Mach3-dOPM_Manual (https://mach3cancer.org/). This is an open-source project that aims to allow experimenters to conduct their own dOPM studies. 
