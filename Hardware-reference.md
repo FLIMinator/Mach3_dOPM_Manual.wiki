@@ -33,10 +33,15 @@ We use the Omicron control software for low level control of lasers and the NIS-
 
 We use the pikromove software for low level control of the linear actuator that the prism mirrors are mounted on. We use NIS-elements software to communicate with the actuator via the DAQ box. More details will go here shortly in addition to common routines we use in NIS-elements software.
 
-https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/pikromove_run_macro_to_set_external_voltage_command.JPG
-https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/run_pikromove_tool_first_step_USB_connection.JPG
-https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/try_referencing_axis.JPG
-https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/unreferenced_pikromove.JPG
+![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/pikromove_tool.JPG)
+
+![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/run_pikromove_tool_first_step_USB_connection.JPG)
+
+![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/try_referencing_axis.JPG)
+
+![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/unreferenced_pikromove.JPG)
+
+![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/pikromove_run_macro_to_set_external_voltage_command.JPG)
 
 ## Photo of system
 
