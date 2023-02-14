@@ -35,7 +35,7 @@ _Feedback/Notes?_
 
 ### Which water and when?
 
-Example of a MilliQ machine for Type 1 water
+Example of a MilliQ machine for Type 1 water dispenser and types of bottles for storage.
 
 <img src="https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/bottles.jfif"  width="250" height="250">
 
