@@ -33,15 +33,25 @@ We use the Omicron control software for low level control of lasers and the NIS-
 
 We use the pikromove software for low level control of the linear actuator that the prism mirrors are mounted on. We use NIS-elements software to communicate with the actuator via the DAQ box. More details will go here shortly in addition to common routines we use in NIS-elements software.
 
+See the PI icon on the toolbar or search 'Pikromove' in windows home tab.
+
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/pikromove_tool.JPG)
 
+If you cannot see USB connection of your device here then it is not connected to the computer.
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/run_pikromove_tool_first_step_USB_connection.JPG)
 
+Try referencing axis, similar to autozero it allows axis to find its location and check it's working correctly.
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/try_referencing_axis.JPG)
 
+If previously the pimag was run in external voltage control mode as we want it to be when communicating to it via nis-elements then the this step will not work.
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/unreferenced_pikromove.JPG)
 
+Before running this step below you must turn on the servo control. If not sure contact someone. 
 ![](https://github.com/FLIMinator/Mach3_dOPM_Manual/blob/main/screenshots/pikromove_run_macro_to_set_external_voltage_command.JPG)
+
+A few more details are needed for above to be clear.
+
+If you power cycle the stage controller buy pulling out the plug then you should be able to connect and reference/autozero and then turn on the servo and then run the macro with the commands to set the stage controller so it response to analog voltages sent by the DAQ box. The DAQ box is controlled by NIS-elements - see DAQ box + NIS info for details.
 
 ## Photo of system
 
