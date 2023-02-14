@@ -11,6 +11,7 @@ I've uploaded the [pdf manual](https://github.com/FLIMinator/Mach3_dOPM_Manual/b
 * [NIS elements: optical configuration](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:optical-configuration)
 * [NIS elements: macros](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:macros)
 * [NIS elements: Ti2 configuration](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:Ti2-configuration)
+* [NIS elements: initiating stage](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:initiating-stage)
 * [NIS elements: system diagnostics](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:system-diagnostics)
 * [NIS elements: position-lists](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:position-lists)
 * [NIS elements: ND-acquisition](https://github.com/FLIMinator/Mach3Manual/wiki/NIS-elements:ND-acquisition)
