@@ -1,3 +1,12 @@
+## Temperature stability
+* room air conditioning
+* okolabs environment control
+* winter/summer and building temperature control
+* temperature of dOPM optics
+* is water cooling for dOPM camera on. Is camera functioning correctly.
+
+Consider monitoring the temperature - see ways to monitor temperature
+
 ## stage not connecting in nis-elements
 Disconnect stage USB connection and power cycle and restart NIS-elements.
 
