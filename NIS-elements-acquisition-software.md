@@ -1,3 +1,7 @@
+# First draft of simple guide to get started
+
+# Detailed notes - work in progress
+
 ## Introduction
 
 The hardware control is based around Nikons NIS-Elements software.
