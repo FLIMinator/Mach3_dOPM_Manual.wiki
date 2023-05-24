@@ -1,4 +1,4 @@
-# Troubleshooting
+# Troubleshooting test
 
 [See troubleshooting page if something is not working.](https://github.com/FLIMinator/Mach3_dOPM_Manual/wiki/Troubleshooting)
 
